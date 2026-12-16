@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from model import Event
+from schema import Event
 app=FastAPI()
 
 
