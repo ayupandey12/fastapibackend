@@ -9,7 +9,7 @@ class Employeecreate(BaseModel):
     age:int=Field(gt=18)
     department:str
     salary:float=Field(gt=0)
-    join_daite:date
+    join_date:date
     @field_validator('name')
     @classmethod
     def checkname(cls,v:str)->str:
@@ -24,7 +24,7 @@ class Employeereplace(BaseModel):
     age:int=Field(gt=18)
     department:str
     salary:float=Field(gt=0)
-    join_daite:date
+    join_date:date
     @field_validator('name')
     @classmethod
     def checkname(cls,v:str)->str:
@@ -38,7 +38,7 @@ class Employeeupdate(BaseModel):
     age:Optional[int]=Field(default=None,gt=18)
     department:Optional[str]=None
     salary:Optional[float]=Field(default=None,gt=0)
-    join_daite:Optional[date]=None
+    join_date:Optional[date]=None
     @field_validator('name')
     @classmethod
     def checkname(cls,v:str)->str:
